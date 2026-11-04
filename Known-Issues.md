@@ -4,17 +4,9 @@ These were checked against the `Version-2.0` branch.
 
 ## Problems that can lose work
 
-### Some dropped files lock the page
+### Dropped files can lock the page in older builds
 
-**What happens:** the page dims, and nothing responds to the mouse. The loading overlay never clears, and even the **close** button on a message is blocked.
-
-**When:** you drop any of these on the view:
-
-- A library file (`.matlib` or `.ltslib`). The import itself succeeds, and a **Success** message appears behind the overlay.
-- A `scene.json` file.
-- Any file type SceneEditor doesn't support.
-
-**What to do:** reload the page, which loses unsaved work. To avoid it, load libraries with the toolbar's up arrow, and drop only [supported model files](Loading-and-Viewing-Models#loading-files).
+In Version 2.0 this is fixed. Builds made before the fix, which may include the [online version](Getting-Started#open-the-editor), can dim the page and stop responding when you drop a library file, a `scene.json` or an unsupported file. If that happens, reload the page, which loses unsaved work. To avoid it there, load libraries with the toolbar's up arrow, and drop only [supported model files](Loading-and-Viewing-Models#loading-files).
 
 ### Saved `scene.json` files can't be reopened
 

@@ -28,14 +28,12 @@ Library files don't record which object uses which material. Only saving the sce
 
 ### The Three scene format
 
-`scene.json` is the output of three.js's `Scene.toJSON()`, for loading with three.js's `ObjectLoader`. **SceneEditor can't open it**, and dropping it locks the page. Keep a glTF copy of anything you want to edit again.
+`scene.json` is the output of three.js's `Scene.toJSON()`, for loading with three.js's `ObjectLoader`. **SceneEditor can't open it.** Keep a glTF copy of anything you want to edit again.
 
 ## Saving and loading libraries
 
-Use the down arrow on the library toolbar to save, and the up arrow to load. Each file holds the whole library, however its tooltip is worded. Material libraries include their textures, so they can be large: the default library is about 14 MB.
+Use the down arrow on the library toolbar to save. To load, use the up arrow, or drop the file on the view. Each file holds the whole library, however its tooltip is worded. Material libraries include their textures, so they can be large: the default library is about 14 MB.
 
 Loading **adds** the file's sets to your library. It doesn't replace them, so loading into the default library leaves you with two copies of each default set. The exception is an empty library, which the file replaces. For a clean result, click **X** (**Remove all**) on the toolbar first.
-
-> **Load libraries with the toolbar button, not by dropping them.** Dropping a library file imports it, but then locks the page. See [Known issues](Known-Issues).
 
 Next: [Known issues](Known-Issues)

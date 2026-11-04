@@ -12,9 +12,11 @@ Drag files from your file manager onto the view. There's no **Open** button for 
 | `.stl` | STL | Loads with a default metallic material, which can look black. See [below](#stl-models-look-black). |
 | `.polygons` | SceneEditor polygon list | A JSON list of polygons. |
 
-**Only drop these file types.** Any other file, including a `scene.json` saved by SceneEditor, locks the page until you reload it, and you lose your unsaved work. See [Known issues](Known-Issues).
+If you drop only other file types, including a `scene.json` saved by SceneEditor, a **Nothing to load** message lists them. Other files dropped alongside a model are ignored, or used by it if they're its textures or buffers.
 
 If a model can't be read, a **Failure** message explains why. Close it and carry on, as the scene is unaffected.
+
+You can also drop `.ltslib` and `.matlib` [library files](Saving-Your-Work#saving-and-loading-libraries) here.
 
 ### Dropping more files
 
