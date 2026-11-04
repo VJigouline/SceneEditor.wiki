@@ -6,7 +6,7 @@ SceneEditor keeps nothing between visits. **Reloading the page returns it to the
 
 | To keep | Save | From | Can SceneEditor load it again? |
 |---|---|---|---|
-| The finished scene, with assigned materials | `scene.gltf` | **Scene** tab | Yes, by dropping it on the view, but its lighting changes (see below) |
+| The finished scene, with assigned materials | `scene.gltf` | **Scene** tab | Yes, with **Open files** or by dropping it on the view, but its lighting changes (see below) |
 | The scene, for use in your own three.js code | `scene.json` | **Scene** tab | **No** |
 | Your lights | `<library name>.ltslib` | **Lights** tab | Yes, with **Load light set** |
 | Your materials | `<library name>.matlib` | **Materials** tab | Yes, with **Load material set** |
