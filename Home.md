@@ -1,0 +1,29 @@
+# SceneEditor user guide
+
+SceneEditor is a browser-based editor for [three.js](https://threejs.org/) scenes. You drop 3D models into it, then light them, change their materials and save the result.
+
+![SceneEditor with a model loaded](images/loaded-model.png)
+
+## What you can do
+
+- View glTF, GLB, Collada (`.dae`) and STL models.
+- Add, position and adjust lights, and switch between sets of lights.
+- Pick objects in the view, then edit their materials or assign new ones.
+- Apply textures, bump maps, normal maps and environment maps.
+- Save lights and materials as library files to reuse in other projects.
+- Save the finished scene as glTF.
+
+SceneEditor can't model geometry, or move or delete the objects you load.
+
+## Guide
+
+1. [Getting started](Getting-Started): open the editor and try it in five minutes
+2. [Loading and viewing models](Loading-and-Viewing-Models): file types, the view and navigation
+3. [Lights](Lights): light sets, light types and moving lights
+4. [Materials](Materials): selecting objects, assigning materials and using textures
+5. [Saving your work](Saving-Your-Work): what is saved where, and how to get it back
+6. [Known issues](Known-Issues): problems to avoid, with workarounds
+
+> **Save often.** SceneEditor has no undo and no autosave, and reloading the page discards everything you haven't saved. See [Saving your work](Saving-Your-Work).
+
+This guide describes the `Version-2.0` branch.
