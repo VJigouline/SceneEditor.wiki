@@ -16,6 +16,10 @@ Choose where to show it in **Show ray traced image**, or use the first three but
 
 A blocky preview appears first, then the image sharpens with every pass. Below the choice, a line such as **Tracing: 12 of 64 samples, 3.4 s** shows the progress, and changes to **Done** when it has finished.
 
+### Switching with Z
+
+Press **Z** to switch between the three.js (WebGL) view and the ray traced view in the main view, as in Blender. It works on any tab, and in the separate window, where it closes the window and goes back to the three.js view. Z does nothing while you're typing in a field or choosing from a list, and Ctrl+Z, Cmd+Z and Alt+Z are left alone.
+
 You can keep working while it traces. You can rotate, pan and zoom, change lights and assign materials, and each change starts the image again from the preview.
 
 ### The separate window
