@@ -21,7 +21,7 @@ There's no undo, and **New empty scene** acts without asking. [Save](Saving-Your
 | Item | Details |
 |---|---|
 | **Model** tab | Empty, reserved for future work. |
-| **Cast shadow** | Shows no shadows, because loaded objects don't cast or receive them. |
+| **Cast shadow** | Shows no shadows in the WebGL view, because loaded objects don't cast or receive them. The [ray traced view](Ray-Tracing) shows shadows. |
 | **Distance** on point lights and spotlights | Typing a value has no effect. |
 | Moving or deleting objects | Not available. Only lights can be moved. |
 | Rectangular area lights | Not offered as a light type. |

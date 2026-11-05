@@ -104,4 +104,4 @@ An environment map supplies the surroundings that a surface reflects or refracts
 
 In the **Get cube** dialog, click each direction and choose its image. The first image you pick also fills every empty slot, so replace the ones you want to differ, then click **Ok**. Images of different sizes are resized to match.
 
-Next: [Saving your work](Saving-Your-Work)
+Next: [Ray tracing](Ray-Tracing)

@@ -11,6 +11,7 @@ SceneEditor is a browser-based editor for [three.js](https://threejs.org/) scene
 - Pick objects in the view, then edit their materials or assign new ones.
 - Apply textures, bump maps, normal maps and environment maps.
 - Save lights and materials as library files to reuse in other projects.
+- Ray trace the view, with shadows and reflections, and save the image.
 - Save the finished scene as glTF.
 
 SceneEditor can't model geometry, or move or delete the objects you load.
@@ -21,8 +22,9 @@ SceneEditor can't model geometry, or move or delete the objects you load.
 2. [Loading and viewing models](Loading-and-Viewing-Models): file types, the view and navigation
 3. [Lights](Lights): light sets, light types and moving lights
 4. [Materials](Materials): selecting objects, assigning materials and using textures
-5. [Saving your work](Saving-Your-Work): what is saved where, and how to get it back
-6. [Known issues](Known-Issues): problems to avoid, with workarounds
+5. [Ray tracing](Ray-Tracing): a ray traced view with shadows and reflections
+6. [Saving your work](Saving-Your-Work): what is saved where, and how to get it back
+7. [Known issues](Known-Issues): problems to avoid, with workarounds
 
 > **Save often.** SceneEditor has no undo and no autosave, and reloading the page discards everything you haven't saved. See [Saving your work](Saving-Your-Work).
 

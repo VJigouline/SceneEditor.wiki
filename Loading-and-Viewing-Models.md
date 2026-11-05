@@ -61,4 +61,6 @@ On the **Materials** tab, a left click on an object selects it, so hold **Alt** 
 | **NEW** | **New empty scene.** Removes all models straight away, with no confirmation. Your lights and libraries stay. |
 | Frame | **Fit to view.** Fits the whole scene into the view. |
 
+Below the tools, **Ray traced view** switches the view to a ray traced image. See [Ray tracing](Ray-Tracing).
+
 Next: [Lights](Lights)
