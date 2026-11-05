@@ -23,14 +23,17 @@ You need a browser with WebGL. Everything you load stays in your browser, and mo
 
 ![The empty editor](images/empty-editor.png)
 
-The large area on the left is the **view**, where you drop files and see the scene. The panel on the right has four tabs:
+The large area on the left is the **view**, where you drop files and see the scene. The panel on the right has five tabs:
 
 | Tab | Use |
 |---|---|
 | **Model** | Nothing yet. It's a placeholder for future work. |
 | **Lights** | Create and adjust lights. |
 | **Materials** | Select objects and edit materials. |
-| **Scene** | Clear the scene, fit it to the view, and save it. |
+| **Photorealistic** | Ray trace the scene, in the view or a separate window. |
+| **Scene** | Open files, clear the scene, fit it to the view, and save it. |
+
+When the panel is too narrow for all five, arrows at either end of the tabs scroll them.
 
 Drag the bar between the view and the panel to resize them.
 
