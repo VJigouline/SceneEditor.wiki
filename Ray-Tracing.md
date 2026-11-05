@@ -76,7 +76,7 @@ Settings take effect at once and start the image again. The circular arrow on th
 
 - **Shadows.** The WebGL view shows no shadows, because loaded objects don't cast them. The ray traced image does, unless **Shadows** is **None**.
 - **Reflections.** Metallic and glossy materials reflect the other objects in the scene. Where a reflection sees nothing, it shows the material's environment map, or black without one. That's why metals can still look dark, as they do in the WebGL view.
-- **Glass.** Mesh Physical materials with transmission let light through, tinted by their colour. With a thickness above 0, they also bend it.
+- **Glass.** Mesh Physical materials with transmission let light through, tinted by their colour. With a thickness above 0, they also bend it, and glass coloured by absorption (glTF's attenuation colour and distance) gets darker the more glass the light passes through. Thick parts therefore look deeper than in the WebGL view, which can only estimate the thickness.
 - **No handles.** In the main view, light handles and the move control aren't drawn. Use the separate window, or turn ray tracing off, to move lights by their handles.
 - **Same colours.** With the default settings, matte surfaces lit directly look the same in both. The ray tracer uses three.js's own lighting formulas and the view's tone mapping.
 
