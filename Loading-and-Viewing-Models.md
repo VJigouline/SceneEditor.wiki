@@ -13,6 +13,7 @@ There are two ways to load files:
 | `.gltf` | glTF | If it uses separate `.bin` or texture files, see [below](#models-with-separate-files). |
 | `.dae` | Collada | If it uses separate textures, see [below](#models-with-separate-files). |
 | `.stl` | STL | Loads with a default metallic material, which can look black. See [below](#stl-models-look-black). |
+| `.ifc` | IFC building model | IFC2X3, or any IFC4 version up to IFC4X3, detected from the file. See [below](#ifc-models). |
 | `.polygons` | SceneEditor polygon list | A JSON list of polygons. |
 
 If you load only other file types, including a `scene.json` saved by SceneEditor, a **Nothing to load** message lists them. Other files loaded alongside a model are ignored, or used by it if they're its textures or buffers.
@@ -33,6 +34,14 @@ A `.gltf` or `.dae` file can depend on other files. Load them together:
 Each load **adds** to the scene, and doesn't replace it. The view then refits to everything in the scene. To start again, open **Scene** and click **New empty scene** (the **NEW** icon) first.
 
 Models aren't rescaled to match each other. A model in millimetres next to one in metres keeps that size difference, and one may look tiny.
+
+### IFC models
+
+IFC files from building design software load with their colours, in metres. SceneEditor reads IFC2X3 and every version of IFC4, including IFC4X3, and works out which one a file uses. Older versions, such as IFC2X2, show a **Failure** message.
+
+- **What comes in:** walls, slabs, roofs, beams, columns, windows, doors, pipes and the other building elements, with openings cut where windows and doors go. Rooms (IfcSpace) are left out, as they would hide what's inside them.
+- **What's left out:** curved faces that some programs export as B-spline surfaces. Anything left out is listed as a warning in the browser's console (F12).
+- **How long it takes:** models of a few megabytes load in well under a second. Very large models take longer, and the page doesn't respond until they've loaded.
 
 ### STL models look black
 

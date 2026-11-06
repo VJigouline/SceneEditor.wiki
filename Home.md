@@ -6,7 +6,7 @@ SceneEditor is a browser-based editor for [three.js](https://threejs.org/) scene
 
 ## What you can do
 
-- View glTF, GLB, Collada (`.dae`) and STL models.
+- View glTF, GLB, Collada (`.dae`), STL and IFC (`.ifc`, IFC2X3 to IFC4X3) models.
 - Add, position and adjust lights, and switch between sets of lights.
 - Pick objects in the view, then edit their materials or assign new ones.
 - Apply textures, bump maps, normal maps and environment maps.
