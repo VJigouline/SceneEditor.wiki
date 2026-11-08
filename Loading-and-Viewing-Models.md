@@ -14,6 +14,7 @@ There are two ways to load files:
 | `.dae` | Collada | If it uses separate textures, see [below](#models-with-separate-files). |
 | `.stl` | STL | Loads with a default metallic material, which can look black. See [below](#stl-models-look-black). |
 | `.ifc` | IFC building model | IFC2X3, or any IFC4 version up to IFC4X3, detected from the file. See [below](#ifc-models). |
+| `.stp`, `.step`, `.p21`, `.stpz` | STEP CAD model | AP203, AP214 or AP242, detected from the file. `.stpz` is compressed STEP. See [below](#step-models). |
 | `.polygons` | SceneEditor polygon list | A JSON list of polygons. |
 
 If you load only other file types, including a `scene.json` saved by SceneEditor, a **Nothing to load** message lists them. Other files loaded alongside a model are ignored, or used by it if they're its textures or buffers.
@@ -42,6 +43,25 @@ IFC files from building design software load with their colours, in metres. Scen
 - **What comes in:** walls, slabs, roofs, beams, columns, windows, doors, pipes and the other building elements, with openings cut where windows and doors go. Rooms (IfcSpace) are left out, as they would hide what's inside them.
 - **What's left out:** curved faces that some programs export as B-spline surfaces. Anything left out is listed as a warning in the browser's console (F12).
 - **How long it takes:** models of a few megabytes load in well under a second. Very large models take longer, and the page doesn't respond until they've loaded.
+
+### STEP models
+
+STEP files from mechanical CAD programs load in metres, with their assembly structure and their colours. SceneEditor reads the AP203, AP214 and AP242 versions of STEP, and works out which one a file uses.
+
+- **What comes in:**
+  - **Solids and surfaces:** flat, cylindrical, conical, spherical, toroidal and free-form (NURBS) faces, turned into triangles. Curved faces are smooth to within 0.1% of each part's size.
+  - **Assemblies:** each part and sub-assembly becomes a group in the scene, placed as in the assembly. Repeated parts, such as screws, share their geometry.
+  - **AP242 meshes:** triangle meshes stored in AP242 files, used when a part has no exact geometry.
+- **What's left out:**
+  - **Annotations:** dimensions, tolerances and notes (PMI).
+  - **Wireframe geometry.**
+  - **Hidden parts:** parts the file marks as hidden.
+  - **Unreadable faces:** faces that can't be read are listed as warnings in the browser's console (F12).
+- **How long it takes:**
+  - **Typical parts and assemblies** load in a second or two.
+  - **Large assemblies** take longer, especially with modelled screw threads: about 25 seconds for a 15 MB assembly. The page doesn't respond until they've loaded.
+
+A file that isn't STEP, or an IFC file renamed to `.stp`, shows a **Failure** message.
 
 ### STL models look black
 
